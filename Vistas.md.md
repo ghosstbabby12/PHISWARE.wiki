@@ -1,14 +1,31 @@
-# 1. Vista funcional
-Representa las interacciones del sistema de gestión de proyectos con los usuarios y servicios externos. Permite visualizar cómo los usuarios se comunican con el sistema y cómo este gestiona la conexión con bases de datos u otros módulos de soporte.
+# Vistas arquitectónicas
 
-<img width="2720" height="2040" alt="image" src="https://github.com/user-attachments/assets/b720c51e-76eb-4328-9280-5daa825f56a8" />
+La arquitectura se describe con cuatro vistas, siguiendo el enfoque de Rozanski y Woods y la idea de describir un sistema desde varias perspectivas de Kruchten.
 
-# 2. Vista lógica 
-Describe la estructura lógica del sistema, mostrando los roles de los usuarios (Administrador, Líder de Proyecto, Empleado) y su relación con los proyectos, tareas y reportes. Ayuda a entender cómo fluye la información dentro de la plataforma.
-<img width="2735" height="1948" alt="image" src="https://github.com/user-attachments/assets/16d113b3-a788-4dd8-b2cb-7e7b50650b13" />
+## 1. Vista de contexto
+Qué hay fuera del sistema y cómo se relaciona con él: usuarios, administrador, plataformas de mensajería, navegadores y servicios externos (Safe Browsing, VirusTotal, RDAP, Have I Been Pwned).
 
-# 3. Vista de desarrollo
-![VistaDesarrollo](https://github.com/user-attachments/assets/1dfb3a6b-a1e3-49aa-a9d3-56726bb6945f)
+![Vista de contexto](https://raw.githubusercontent.com/ghosstbabby12/PHISWARE/main/docs/architecture/vistas/v_contexto.png)
 
-# 4. Vista de despliegue
-![Untitled (3)](https://github.com/user-attachments/assets/f54e20e0-d9da-448b-8632-0fba5ac8f12c)
+## 2. Vista funcional
+Los tres clientes, la API REST (12 controladores, 30 endpoints), los servicios de dominio, la persistencia y los servicios externos.
+
+![Vista funcional](https://raw.githubusercontent.com/ghosstbabby12/PHISWARE/main/docs/architecture/vistas/v_funcional.png)
+
+**Secuencia del análisis de una URL**
+
+![Secuencia](https://raw.githubusercontent.com/ghosstbabby12/PHISWARE/main/docs/architecture/vistas/v_secuencia.png)
+
+## 3. Vista de desarrollo
+Organización del monorepositorio: backend, frontend, extensión y Android.
+
+![Vista de desarrollo](https://raw.githubusercontent.com/ghosstbabby12/PHISWARE/main/docs/architecture/vistas/v_desarrollo.png)
+
+**Canal de integración y ejecución local**
+
+![Canal](https://raw.githubusercontent.com/ghosstbabby12/PHISWARE/main/docs/architecture/vistas/v_canal.png)
+
+## 4. Vista de despliegue
+Producción en Railway: frontend (`phishware.pro`), backend (`api.phishware.pro`) y PostgreSQL, con despliegue automático al hacer push a `main`.
+
+![Vista de despliegue](https://raw.githubusercontent.com/ghosstbabby12/PHISWARE/main/docs/architecture/vistas/v_despliegue.png)
