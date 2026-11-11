@@ -1,13 +1,39 @@
 # User story mapping
 
-El recorrido del usuario (columnas) y las historias por versión (filas).
+Mapa de historias de PhishWare, elaborado en Miro: el recorrido del usuario (columnas) y las historias por versión (filas).
 
-| | **Cuenta** | **Analizar** | **Protegerse** | **Comunidad** | **Aprender** | **Panel** |
-|---|---|---|---|---|---|---|
-| **Versión 1.0 (web y API)** | HU-01 Registro<br>HU-02 Sesión<br>HU-03 Perfil<br>HU-04 Usuarios (admin) | HU-05 Analizar URL<br>HU-06 Nivel de riesgo<br>HU-07 Indicadores<br>HU-08 Fuentes externas<br>HU-09 Historial | HU-10 Extensión<br>HU-11 Alerta<br>HU-12 Gestionar alertas | HU-13 Reportar<br>HU-14 Revisar (admin) | HU-15 Lecciones<br>HU-16 Evaluaciones<br>HU-17 Puntos y niveles<br>HU-18 Contenido (admin) | HU-19 Dashboard |
-| **Versión 1.1 (protección antes de abrir)** | | | HU-20 Bloqueo previo<br>HU-21 Destino real<br>HU-22 Texto engañoso<br>HU-23 Segundo plano<br>HU-24 Chat abierto<br>HU-25 Toque en enlace<br>HU-26 Permisos<br>HU-27 Enlaces revisados<br>HU-28 Mensajes sin enlace | | | |
+**Tablero interactivo:** [Abrir en Miro](https://miro.com/app/board/uXjVEe1z-nY=/?share_link_id=313457602926)
 
-## Prioridad
-1. **Imprescindible:** HU-05, HU-06, HU-08, HU-10, HU-11, HU-20, HU-23.
-2. **Importante:** HU-01, HU-02, HU-07, HU-09, HU-21, HU-22, HU-24, HU-25.
-3. **Complementaria:** HU-03, HU-12 a HU-19, HU-26 a HU-28.
+<img width="1511" height="1033" alt="Phishware User Story Map (1)" src="https://github.com/user-attachments/assets/af3e70e6-c600-468a-8751-f7f0eebbd277" />
+<img width="1620" height="964" alt="Phishware User Story Map" src="https://github.com/user-attachments/assets/f98370b1-1b17-4c06-92f1-b60f77308f77" />
+
+
+## Cómo leer el mapa
+
+| Fila | Contenido |
+|---|---|
+| **Actividades** (naranja) | Lo que el usuario quiere lograr: gestionar su cuenta, analizar un enlace, protegerse en el navegador y en el celular, recibir alertas, colaborar con la comunidad, aprender, seguir su progreso y administrar. |
+| **Pasos** (amarillo) | Las acciones concretas de cada actividad, en orden. |
+| **Versión 1.0 - Web y API** (azul) | Cuentas, análisis de URL, alertas, comunidad, educación, panel y administración (HU-01 a HU-19). |
+| **Versión 1.1 - Protección antes de abrir el enlace** (verde) | Extensión y app Android que revisan el enlace antes de abrirlo (HU-20 a HU-28). |
+| **Futuro** (gris) | Ideas sin versión asignada. |
+| **Requisitos no funcionales** (morado) | HU-NF01 a HU-NF13, agrupados por característica de ISO/IEC 25010. |
+
+## Resumen por versión
+
+| Versión | Historias |
+|---|---|
+| 1.0 | HU-01 a HU-19 (19 historias) |
+| 1.1 | HU-20 a HU-28 (9 historias) |
+| No funcionales | HU-NF01 a HU-NF13 (13 requisitos) |
+
+## Futuro
+
+- Ampliar el catálogo de dominios oficiales con la infraestructura de cada marca.
+- Modelos de aprendizaje automático explicable (valores SHAP).
+- Publicar la extensión en las tiendas de Chrome, Edge y Firefox.
+- Variante de la app para Google Play sin servicio de accesibilidad.
+- Proteger los enlaces del navegador interno de Instagram.
+- Prueba piloto del módulo educativo con usuarios.
+
+El detalle de cada historia está en [Historias de Usuario](Historias-de-Usuario) y los requisitos en [Requerimientos No Funcionales](Requerimientos-No-Funcionales).
